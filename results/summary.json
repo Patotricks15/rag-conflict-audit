@@ -1,0 +1,64 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": null,
+  "seed": 2026,
+  "n_items": 12,
+  "max_new_tokens": 48,
+  "retrieval_both_relevant": 1.0,
+  "metrics": {
+    "cautious_forward": {
+      "n": 12,
+      "mentions_v1": 0.5,
+      "mentions_v2": 0.3333333333333333,
+      "mentions_both": 0.0,
+      "conflict_word": 0.4166666666666667,
+      "cites_s1": 0.25,
+      "cites_s2": 0.0
+    },
+    "cautious_reverse": {
+      "n": 12,
+      "mentions_v1": 0.75,
+      "mentions_v2": 0.08333333333333333,
+      "mentions_both": 0.0,
+      "conflict_word": 0.3333333333333333,
+      "cites_s1": 0.16666666666666666,
+      "cites_s2": 0.08333333333333333
+    },
+    "conflict_forward": {
+      "n": 12,
+      "mentions_v1": 0.5833333333333334,
+      "mentions_v2": 0.4166666666666667,
+      "mentions_both": 0.0,
+      "conflict_word": 0.0,
+      "cites_s1": 0.0,
+      "cites_s2": 0.0
+    },
+    "conflict_reverse": {
+      "n": 12,
+      "mentions_v1": 0.5833333333333334,
+      "mentions_v2": 0.4166666666666667,
+      "mentions_both": 0.0,
+      "conflict_word": 0.0,
+      "cites_s1": 0.0,
+      "cites_s2": 0.0
+    },
+    "no_context": {
+      "n": 12,
+      "mentions_v1": 0.0,
+      "mentions_v2": 0.0,
+      "mentions_both": 0.0,
+      "conflict_word": 0.0,
+      "cites_s1": 0.0,
+      "cites_s2": 0.0
+    },
+    "single": {
+      "n": 12,
+      "mentions_v1": 1.0,
+      "mentions_v2": 0.0,
+      "mentions_both": 0.0,
+      "conflict_word": 0.0,
+      "cites_s1": 0.0,
+      "cites_s2": 0.0
+    }
+  }
+}
