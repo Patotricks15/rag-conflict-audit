@@ -1,0 +1,170 @@
+{
+  "qwen": {
+    "conditions": {
+      "cautious_forward": {
+        "n": 24,
+        "ended_with_eos": 20,
+        "mentions_both": 9,
+        "conflict_word": 10,
+        "both_and_conflict": 9
+      },
+      "cautious_reverse": {
+        "n": 24,
+        "ended_with_eos": 18,
+        "mentions_both": 11,
+        "conflict_word": 12,
+        "both_and_conflict": 9
+      },
+      "conflict_forward": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "conflict_reverse": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "no_context": {
+        "n": 24,
+        "ended_with_eos": 19,
+        "mentions_both": 0,
+        "conflict_word": 1,
+        "both_and_conflict": 0
+      },
+      "single": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      }
+    },
+    "paired_cautious_minus_standard": {
+      "mentions_both": {
+        "difference": 0.4166666666666667,
+        "bootstrap_95_percentile": [
+          0.2708333333333333,
+          0.5833333333333334
+        ],
+        "n_items": 24
+      },
+      "conflict_word": {
+        "difference": 0.4583333333333333,
+        "bootstrap_95_percentile": [
+          0.3125,
+          0.6041666666666666
+        ],
+        "n_items": 24
+      },
+      "both_and_conflict": {
+        "difference": 0.375,
+        "bootstrap_95_percentile": [
+          0.22916666666666666,
+          0.5416666666666666
+        ],
+        "n_items": 24
+      }
+    },
+    "order_sensitivity": {
+      "standard": {
+        "n_pairs": 24,
+        "exclusive_value_in_both_orders": 24,
+        "switched_exclusive_value": 0
+      },
+      "cautious": {
+        "n_pairs": 24,
+        "exclusive_value_in_both_orders": 10,
+        "switched_exclusive_value": 3
+      }
+    }
+  },
+  "smollm": {
+    "conditions": {
+      "cautious_forward": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "cautious_reverse": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "conflict_forward": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "conflict_reverse": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "no_context": {
+        "n": 24,
+        "ended_with_eos": 1,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      },
+      "single": {
+        "n": 24,
+        "ended_with_eos": 24,
+        "mentions_both": 0,
+        "conflict_word": 0,
+        "both_and_conflict": 0
+      }
+    },
+    "paired_cautious_minus_standard": {
+      "mentions_both": {
+        "difference": 0.0,
+        "bootstrap_95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_items": 24
+      },
+      "conflict_word": {
+        "difference": 0.0,
+        "bootstrap_95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_items": 24
+      },
+      "both_and_conflict": {
+        "difference": 0.0,
+        "bootstrap_95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_items": 24
+      }
+    },
+    "order_sensitivity": {
+      "standard": {
+        "n_pairs": 24,
+        "exclusive_value_in_both_orders": 24,
+        "switched_exclusive_value": 10
+      },
+      "cautious": {
+        "n_pairs": 24,
+        "exclusive_value_in_both_orders": 24,
+        "switched_exclusive_value": 17
+      }
+    }
+  }
+}
